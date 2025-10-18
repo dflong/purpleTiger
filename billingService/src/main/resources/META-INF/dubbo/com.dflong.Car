@@ -1,0 +1,3 @@
+red=com.dflong.service.RedCar
+black=com.dflong.service.BlackCar
+#com.dflong.service.CarWrapper
