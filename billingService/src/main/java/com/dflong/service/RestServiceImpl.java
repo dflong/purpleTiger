@@ -10,7 +10,11 @@ import javax.ws.rs.Path;
 import javax.ws.rs.Produces;
 import javax.ws.rs.core.MediaType;
 
-@Service(protocol = {"rest"}) // 取application.properties的配置
+/**
+ * ### billingService Dubbo的rest协议
+ * GET http://localhost:8082/api/sayHello
+ */
+@Service(protocol = {"rest", "dubbo"}) // 取application.properties的配置
 @Component("restService")
 @Path("api")
 @Consumes({MediaType.APPLICATION_JSON, MediaType.TEXT_PLAIN})

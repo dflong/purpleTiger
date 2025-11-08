@@ -17,4 +17,9 @@ public class BillingServiceImpl implements BillingService {
         System.out.println("dubbo 请求开始处理 ...");
         return totalAmount.add(reduceAmount);
     }
+
+    @Override
+    public String getCurrency() {
+        return "";
+    }
 }
